@@ -1,0 +1,61 @@
+:root {
+  color-scheme: light dark;
+
+  --accent-color: #f59e0b;
+  --accent-color-hover: #d97706;
+  --accent-glow: rgba(245, 158, 11, 0.24);
+
+  --bg-primary: light-dark(#f8fafc, #08090d);
+  --bg-secondary: light-dark(#ffffff, #11131b);
+  --bg-tertiary: light-dark(#f1f5f9, #181b26);
+  --bg-elevated: light-dark(#e2e8f0, #202433);
+  --bg-glass: light-dark(rgba(255, 255, 255, 0.82), rgba(14, 16, 23, 0.82));
+
+  --border-subtle: light-dark(rgba(15, 23, 42, 0.1), rgba(255, 255, 255, 0.08));
+  --border-strong: light-dark(rgba(15, 23, 42, 0.2), rgba(255, 255, 255, 0.18));
+
+  --text-primary: light-dark(#0f172a, #f8fafc);
+  --text-secondary: light-dark(#475569, #94a3b8);
+  --text-muted: light-dark(#64748b, #64748b);
+
+  --danger: #f43f5e;
+  --success: #10b981;
+  --info: #06b6d4;
+  --warning: #f59e0b;
+
+  --font-main: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-full: 9999px;
+
+  --target-size: 36px;
+  --sidebar-width: 230px;
+  --bottom-nav-height: 64px;
+  --space-unit: 1rem;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-density="compact"] {
+  --space-unit: 0.72rem;
+}
+
+:root[data-contrast="high"] {
+  --border-subtle: light-dark(rgba(15, 23, 42, 0.35), rgba(255, 255, 255, 0.35));
+  --border-strong: light-dark(rgba(15, 23, 42, 0.6), rgba(255, 255, 255, 0.6));
+}
+
+@media (pointer: coarse) {
+  :root {
+    --target-size: 44px;
+  }
+}
